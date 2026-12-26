@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Guitare</title>
+    <meta name="theme-color" content="#13201e" />
+    <meta name="robots" content="noindex" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Guitare" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/guitare-app/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/guitare-app/icone-180.png" />
+    <style>
+      html, body { height: 100%; background: #13201e; }
+      body {
+        overflow: hidden; margin: 0; overscroll-behavior: none; touch-action: manipulation;
+        font-family: -apple-system, system-ui, sans-serif;
+        -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+      }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  <link rel="icon" href="/guitare-app/favicon.ico"/></head>
+  <body>
+    <noscript>Cette app a besoin de JavaScript.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && '/guitare-app' !== '__' + 'BASE__') {
+        addEventListener('load', () => navigator.serviceWorker.register('/guitare-app/sw.js'));
+      }
+    </script>
+  <script src="/guitare-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/guitare-app/_expo/static/js/web/__common-066b02125b11aa8968df9035fc988d84.js" defer></script><script src="/guitare-app/_expo/static/js/web/entry-2d6cc9330b6e66fd22b6d5c5410feddc.js" defer></script>
+</body>
+</html>
