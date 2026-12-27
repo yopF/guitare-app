@@ -19,6 +19,8 @@
         font-family: -apple-system, system-ui, sans-serif;
         -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
       }
+      /* Sans cette règle, Safari empêche d'écrire dans les champs */
+      input, textarea { -webkit-user-select: text; user-select: text; }
       #root { display: flex; height: 100%; flex: 1; }
     </style>
   <link rel="icon" href="/guitare-app/favicon.ico"/></head>
@@ -30,6 +32,6 @@
         addEventListener('load', () => navigator.serviceWorker.register('/guitare-app/sw.js'));
       }
     </script>
-  <script src="/guitare-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/guitare-app/_expo/static/js/web/__common-066b02125b11aa8968df9035fc988d84.js" defer></script><script src="/guitare-app/_expo/static/js/web/entry-2d6cc9330b6e66fd22b6d5c5410feddc.js" defer></script>
+  <script src="/guitare-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/guitare-app/_expo/static/js/web/__common-febedc3eeb9089275c488c10c10218ea.js" defer></script><script src="/guitare-app/_expo/static/js/web/entry-7f8a6f7f8e724a6f958a46cdb69fe746.js" defer></script>
 </body>
 </html>
